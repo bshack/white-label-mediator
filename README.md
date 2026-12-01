@@ -14,10 +14,10 @@ White Label favors explicit composition over framework-owned communication. Medi
 
 Use it independently or compose it with the rest of White Label:
 
-- [`white-label-model`](https://github.com/bshack/white-label-model) can relay namespaced state events through a mediator.
-- [`white-label-router`](https://github.com/bshack/white-label-router) can listen for `router:navigate` intent.
-- [`white-label-view`](https://github.com/bshack/white-label-view) can publish or consume application events without becoming coupled to other components.
-- [`generator-white-label`](https://github.com/bshack/white-label) demonstrates the pieces together.
+- [`white-label-model`](https://github.com/Shackelford-Creative/white-label-model) can relay namespaced state events through a mediator.
+- [`white-label-router`](https://github.com/Shackelford-Creative/white-label-router) can listen for `router:navigate` intent.
+- [`white-label-view`](https://github.com/Shackelford-Creative/white-label-view) can publish or consume application events without becoming coupled to other components.
+- [`generator-white-label`](https://github.com/Shackelford-Creative/white-label) demonstrates the pieces together.
 
 ## Where it fits
 

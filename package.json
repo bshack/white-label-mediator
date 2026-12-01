@@ -35,7 +35,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bshack/white-label-mediator.git"
+    "url": "git+https://github.com/Shackelford-Creative/white-label-mediator.git"
   },
   "keywords": [
     "javascript",
@@ -59,12 +59,12 @@
     "universal"
   ],
   "author": {
-    "name": "Bill Shackelford",
-    "url": "https://github.com/bshack"
+    "name": "Shackelford Creative, LLC",
+    "url": "https://github.com/Shackelford-Creative"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bshack/white-label-mediator/issues"
+    "url": "https://github.com/Shackelford-Creative/white-label-mediator/issues"
   },
   "homepage": "https://whitelabeljs.org/docs/mediator/",
   "devDependencies": {
